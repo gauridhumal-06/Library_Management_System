@@ -1,14 +1,25 @@
-# 📚 SQL-Based Library Management System
+# 📚 Library Management System using SQL
 
-A comprehensive database management and analytical SQL project built using MySQL to simulate real-world library operations. The project focuses on database design, relational modeling, transaction management, and advanced SQL querying to manage books, members, employees, and borrowing activities efficiently.
+## 📌 Project Overview
+
+**Project Title:** Library Management System  
+**Level:** Intermediate  
+**Database:** `library_management`
+
+This project demonstrates the implementation of a Library Management System using SQL. The project focuses on database creation, relational table management, CRUD operations, CTAS operations, stored procedures, and analytical SQL querying.
+
+The system manages information related to branches, employees, members, books, issued books, and returned books while generating useful operational insights through SQL analysis.
 
 ---
 
-# 📌 Short Description / Purpose
+# 🎯 Objectives
 
-The SQL-Based Library Management System was developed to demonstrate practical database management and analytical querying skills using MySQL. The project simulates the backend operations of a library system by managing data related to books, members, employees, branches, and book transactions.
-
-The project not only handles CRUD operations and relational database management but also performs advanced SQL analysis to generate meaningful business insights such as overdue books, branch performance, and top-performing books.
+- Create and manage a relational library database.
+- Perform CRUD operations on library records.
+- Use CTAS (Create Table As Select) for summary table creation.
+- Perform SQL analysis using joins, aggregations, subqueries, and GROUP BY operations.
+- Build stored procedures for handling book issue and return workflows.
+- Generate reports related to overdue books, branch performance, active members, and employee activity.
 
 ---
 
@@ -16,217 +27,269 @@ The project not only handles CRUD operations and relational database management 
 
 The project was built using the following tools and technologies:<br>
 
-• 🗄️ **MySQL** – Used for database creation, relational modeling, and SQL querying.<br>
+• 🗄️ **MySQL** – Used for database creation, querying, and analysis.<br>
 
-• 🧠 **SQL** – Used for joins, subqueries, CTEs, aggregations, window functions, and analytical reporting.<br>
+• 🧠 **SQL Concepts Used** – Joins, Subqueries, GROUP BY, HAVING, Aggregations, CTAS, Stored Procedures.<br>
 
-• ⚙️ **Stored Procedures** – Implemented for reusable database operations and transaction handling.<br>
+• ⚙️ **Stored Procedures** – Used to automate book issuing and return processes.<br>
 
-• 🔗 **Relational Database Design** – Used to establish relationships between books, members, employees, branches, and issued records.<br>
+• 🔗 **Relational Database Design** – Used to establish relationships between tables.<br>
 
-• 📁 **File Formats** – `.sql` files for schema creation, queries, stored procedures, and analysis scripts.
-
----
-
-# 📂 Data Source
-
-Source: Self-designed relational database system for educational and analytical purposes.
-
-The database contains multiple interconnected tables representing core library operations, including:
-
-- Books
-- Members
-- Employees
-- Branches
-- Issue Records
-- Return Records
-
-The structured schema was designed to simulate real-world library workflows and support analytical querying.
+• 📁 **File Formats** – `.sql` files for schema creation and analytical queries.
 
 ---
 
-# ✨ Features / Highlights
+# 🗂️ Database Structure
 
-## • Business Problem
+The database contains the following relational tables:
 
-Traditional library management systems often struggle with efficiently tracking issued books, overdue returns, branch activity, and member engagement when handled manually or without proper database systems.
+- `branch`
+- `employees`
+- `members`
+- `books`
+- `issued_status`
+- `return_status`
 
-Key operational questions included:
-
-- Which books are most frequently issued?
-- Which members have overdue books?
-- Which branches perform the best?
-- How many books are currently issued or returned?
-- How can library records be managed efficiently using SQL?
-
-Without a structured relational database system, maintaining data integrity and generating operational insights becomes difficult.
+These tables are connected using primary keys and foreign key relationships to manage library transactions efficiently.
 
 ---
 
-## • Goal of the Project
+# 🏗️ Database Setup
 
-The primary objectives of this project were to:
+## 📌 Database Creation
 
-- Design a structured relational database system.
-- Simulate real-world library operations using SQL.
-- Manage books, members, employees, and transactions efficiently.
-- Perform analytical querying to extract meaningful operational insights.
-- Demonstrate backend database development and SQL problem-solving skills.
-
----
-
-## • Database Design & Structure
-
-The system was designed using multiple relational tables including:
-
-### 📘 Books Table
-Stores information about:
-- Book ID
-- Title
-- Author
-- Category
-- Availability Status
-
----
-
-### 👤 Members Table
-Stores member-related details such as:
-- Member ID
-- Name
-- Contact Information
-- Membership Details
-
----
-
-### 👨‍💼 Employees Table
-Maintains employee information including:
-- Employee ID
-- Branch Assignment
-- Employee Details
-
----
-
-### 🏢 Branches Table
-Stores branch-level operational data including:
-- Branch ID
-- Branch Name
-- Branch Address
-
----
-
-### 🔄 Transactions Tables
-Tracks:
-- Book Issue Records
-- Return Records
-- Issue Dates
-- Return Dates
-- Overdue Status
-
----
-
-## • Advanced SQL Analysis
-
-The project includes advanced SQL querying and analysis such as:
-
-### 📌 Book Performance Analysis
-Identified:
-- Most issued books
-- Frequently borrowed categories
-- Popular authors
-
----
-
-### 📌 Overdue Member Tracking
-Used SQL queries to identify:
-- Members with overdue returns
-- Pending transactions
-- Late return patterns
-
----
-
-### 📌 Branch Performance Analysis
-Analyzed:
-- Branch-wise issued books
-- Employee activity
-- Transaction volume by branch
-
----
-
-### 📌 SQL Techniques Implemented
-
-The project demonstrates use of:
-
-- Complex Joins
-- Subqueries
-- Common Table Expressions (CTEs)
-- Aggregate Functions
-- CASE WHEN Logic
-- Stored Procedures
-- GROUP BY & HAVING
-- Window Functions
-
----
-
-## • Business Impact & Insights
-
-### 📌 Improved Record Management
-The database structure ensures organized and efficient management of library records.
-
-### 📌 Efficient Transaction Tracking
-Book issue and return activities can be monitored accurately using relational data modeling.
-
-### 📌 Operational Insights
-Advanced SQL analysis provides insights into member activity, branch performance, and popular books.
-
-### 📌 Scalable Database Design
-The relational structure supports future expansion and additional functionalities.
-
-### 📌 Backend SQL Expertise
-The project demonstrates strong understanding of database architecture and analytical querying.
-
----
-
-# 📸 Screenshots / Demos
-
-Show the database schema, ER diagram, or SQL query outputs.
-
-![Project Preview](YOUR_IMAGE_LINK_HERE)
-
-Example:
-
-![Project Preview](https://github.com/yourusername/library-management-system/blob/main/project_preview.png)
-
----
-
-# 📁 Project Structure
-
-```bash
-SQL-Library-Management-System/
-│
-├── Database Schema/
-│   ├── schema.sql
-│
-├── SQL Queries/
-│   ├── analytical_queries.sql
-│   ├── stored_procedures.sql
-│
-├── ER Diagram/
-│   ├── er_diagram.png
-│
-├── README.md
+```sql
+CREATE DATABASE library_management;
 ```
 
 ---
 
-# 🚀 Key Skills Demonstrated
+## 📌 Tables Created
 
-- Relational Database Design
-- SQL Querying & Analysis
-- Stored Procedures
-- Data Modeling
-- Backend Database Development
-- Analytical Problem Solving
-- Data Integrity Management
-- Complex SQL Operations
-- Business Insight Generation
-- Database Architecture
+The following tables were created:
+
+- Branch
+- Employees
+- Members
+- Books
+- Issued Status
+- Return Status
+
+The schema includes:
+- Primary Keys
+- Foreign Keys
+- Relational Constraints
+
+---
+
+# 🔄 CRUD Operations
+
+## 📌 Create Operations
+
+Inserted records into tables such as `books`.
+
+```sql
+INSERT INTO books(isbn, book_title, category, rental_price, status, author, publisher)
+VALUES('978-1-60129-456-2', 'To Kill a Mockingbird', 'Classic', 6.00, 'yes', 'Harper Lee', 'J.B. Lippincott & Co.');
+```
+
+---
+
+## 📌 Read Operations
+
+Retrieved records using SQL queries.
+
+```sql
+SELECT * FROM books;
+```
+
+---
+
+## 📌 Update Operations
+
+Updated member records.
+
+```sql
+UPDATE members
+SET member_address = '125 Oak St'
+WHERE member_id = 'C103';
+```
+
+---
+
+## 📌 Delete Operations
+
+Deleted records from issued status.
+
+```sql
+DELETE FROM issued_status
+WHERE issued_id = 'IS121';
+```
+
+---
+
+# 📊 SQL Analysis & Querying
+
+## 📌 Books Issued by a Specific Employee
+
+```sql
+SELECT * FROM issued_status
+WHERE issued_emp_id = 'E101';
+```
+
+---
+
+## 📌 Members Who Issued More Than One Book
+
+```sql
+SELECT
+    issued_emp_id,
+    COUNT(*)
+FROM issued_status
+GROUP BY 1
+HAVING COUNT(*) > 1;
+```
+
+---
+
+# 🏗️ CTAS (Create Table As Select)
+
+## 📌 Book Issue Count Summary Table
+
+```sql
+CREATE TABLE book_issued_cnt AS
+SELECT b.isbn, b.book_title, COUNT(ist.issued_id) AS issue_count
+FROM issued_status as ist
+JOIN books as b
+ON ist.issued_book_isbn = b.isbn
+GROUP BY b.isbn, b.book_title;
+```
+
+---
+
+# 📈 Data Analysis & Findings
+
+## 📌 Retrieve Books in a Specific Category
+
+```sql
+SELECT * FROM books
+WHERE category = 'Classic';
+```
+
+---
+
+## 📌 Total Rental Income by Category
+
+```sql
+SELECT 
+    b.category,
+    SUM(b.rental_price),
+    COUNT(*)
+FROM issued_status as ist
+JOIN books as b
+ON b.isbn = ist.issued_book_isbn
+GROUP BY 1;
+```
+
+---
+
+## 📌 Members Registered in the Last 180 Days
+
+```sql
+SELECT * FROM members
+WHERE reg_date >= CURRENT_DATE - INTERVAL '180 days';
+```
+
+---
+
+## 📌 Employees with Branch Manager Details
+
+```sql
+SELECT 
+    e1.emp_id,
+    e1.emp_name,
+    e1.position,
+    e1.salary,
+    b.*,
+    e2.emp_name as manager
+FROM employees as e1
+JOIN branch as b
+ON e1.branch_id = b.branch_id    
+JOIN employees as e2
+ON e2.emp_id = b.manager_id;
+```
+
+---
+
+## 📌 Books Not Yet Returned
+
+```sql
+SELECT * FROM issued_status as ist
+LEFT JOIN return_status as rs
+ON rs.issued_id = ist.issued_id
+WHERE rs.return_id IS NULL;
+```
+
+---
+
+# ⚙️ Stored Procedures
+
+## 📌 Procedure for Returning Books
+
+The procedure:
+- Inserts return records
+- Updates book availability status
+- Displays confirmation messages
+
+```sql
+CALL add_return_records('RS138', 'IS135', 'Good');
+```
+
+---
+
+## 📌 Procedure for Issuing Books
+
+The procedure:
+- Checks book availability
+- Issues books if available
+- Updates book status
+- Displays success/error messages
+
+```sql
+CALL issue_book('IS155', 'C108', '978-0-553-29698-2', 'E104');
+```
+
+---
+
+# 📑 Advanced SQL Operations
+
+## 📌 Overdue Books Analysis
+
+Identified members with overdue books using joins and date calculations.
+
+---
+
+## 📌 Branch Performance Report
+
+Created reports showing:
+- Number of books issued
+- Number of books returned
+- Total revenue generated
+
+---
+
+## 📌 Active Members Table
+
+Used CTAS to create a table containing members who issued books within the last 2 months.
+
+---
+
+## 📌 Employee Performance Analysis
+
+Identified employees processing the highest number of book issues.
+
+---
+
+# 📌 Conclusion
+
+This project demonstrates practical SQL skills through the development of a Library Management System. It covers database setup, relational schema design, CRUD operations, stored procedures, CTAS operations, and analytical SQL querying to manage and analyze library operations efficiently.
